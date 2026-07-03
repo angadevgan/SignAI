@@ -144,7 +144,7 @@ streamlit run app.py
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻      Author
 
 **Angad Devgan**
 

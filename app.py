@@ -2,6 +2,7 @@
 #  ASL Sign + Gesture Predictor 🤟
 #  Compatible with MediaPipe 0.9.x AND 0.10.x
 #  Enhanced UI — Dark Cyberpunk Theme
+# comment 
 # ──────────────────────────────────────────────────────────────
 
 import time, tempfile, cv2, numpy as np, av, io
